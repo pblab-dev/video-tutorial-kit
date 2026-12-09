@@ -9,7 +9,6 @@ NIV = {'R': ('Rápido', (46, 160, 90)), 'M': ('Médio', (230, 160, 30)), 'L': ('
 # (nome, subtítulo, nível, imagem, crop_vertical)
 POP = [
  ('3D Animado', 'mundo de argila / low-poly, colorido', 'M', B + '/estilo_3d.jpg', True),
- ('3D Profissional', 'realista, cara de cinema', 'L', B + '/estilo_pro.jpg', True),
  ('Quadro Branco', 'desenhado na hora', 'R', C + '/09.jpg', False),
  ('Dados em Movimento', 'gráficos que contam história', 'R', C + '/10.jpg', False),
  ('Terminal e Código', 'telas de programador', 'R', C + '/13.jpg', False),
